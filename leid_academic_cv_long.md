@@ -326,6 +326,7 @@
 ## 🤝 Professional Service
 
 - **Conference Chair**, 2nd IEEE International Conference on Distributed Ledger Technologies (ICDLT 2026), flagship conference of the IEEE Blockchain Technical Community, Alcobaça, Portugal (December 2026)
+- **Conference Chair** (with Joana Pereira and Miguel de Castro Neto), Lisbon satellite of the 1st IEEE International Conference on Distributed Ledger Technologies (ICDLT 2025) – Blockchain Confluence 2025, Universidade NOVA de Lisboa, Lisbon, Portugal (November 2025)
 
 ---
 
