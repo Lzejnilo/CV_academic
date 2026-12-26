@@ -211,6 +211,7 @@
 ## 🗣️ Invited Talks, Keynotes, and other public speaking
 
 ### 2026
+- **Blockchain Confluence 2026** (co-located with IEEE ICDLT 2026) – Moderator (3 December) and Speaker (4 December), Alcobaça, Portugal (December)
 - **NEOMA Business School Innovation Symposium** Invited Speaker (May)
 - **TBS Education International AI Day** Guest Speaker – Toulouse, France (April)
 - **"Technology panel"** Panel participant – LisbonMBA Alumni Summit, at Nova School of Business and Economics, Lisbon, Portugal (February)
@@ -322,6 +323,12 @@
 
 ---
 
+## 🤝 Professional Service
+
+- **Conference Chair**, 2nd IEEE International Conference on Distributed Ledger Technologies (ICDLT 2026), flagship conference of the IEEE Blockchain Technical Community, Alcobaça, Portugal (December 2026)
+
+---
+
 ## 🏆 Awards & Recognition
 
 - **Honorable Mention** - Nova Lisbon University, Research Impact Narrative Challenge (2024) for Data for Change program impact
@@ -370,6 +377,7 @@
 - **Blockchain Fundamentals** - MSc Program (2021 - ongoing)
 - **Data Science for Impact** - MSc Program (2021 - ongoing)
 - **Algorithmic Governance** - MSc Program (2021 - ongoing)
+- **AI Strategy for Top Management** - Executive Education, co-coordinator with Pedro Oliveira and Paula Marques (2026 - ongoing)
 - **Managing AI-driven organizations** - Executive Education (2023 - ongoing)
 - **Big Data in Management** - Executive Education (2016 - ongoing)
 - **Business intelligence** - Executive Education (2016 - ongoing)
